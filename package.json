@@ -1,0 +1,24 @@
+{
+  "name": "office-assistant-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "个人办公助手 Agent：飞书长连接 + DeepSeek + 本地 SQLite。记忆个人信息、定时提醒、数据分析、IM 推送。",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.49.0",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "openai": "^4.77.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/node-cron": "^3.0.11",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
